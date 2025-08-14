@@ -1,0 +1,22 @@
+{
+    "Anisa": {
+        "name": "Anisa",
+        "role": "Professional",
+        "monthly_income": 50000.0,
+        "country": "IN"
+    },
+    "Bhagya H": {
+        "name": "Bhagya H",
+        "role": "Professional",
+        "monthly_income": 50000.0,
+        "country": "IN"
+    },
+    "Gnaneshwari": {
+        "name": "Gnaneshwari",
+        "monthly_income": 50000,
+        "fixed_expenses": {
+            "rent": 15000,
+            "bills": 5000
+        }
+    }
+}
